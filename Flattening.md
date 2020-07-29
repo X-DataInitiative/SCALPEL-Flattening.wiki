@@ -1,12 +1,8 @@
-# SCALPEL-Flattening: A Scalable Pipeline
+# SCALPEL-Flattening: Flattening Structure
 
 [SCALPEL-Flattening](https://github.com/X-DataInitiative/SCALPEL-Flattening) is a library part of the SCALPEL3 framework. This library, based on Apache Spark, denormalizes Système National des Données de Santé (SNDS) data to accelerate concept extraction when using [SCALPEL-Extraction](https://github.com/X-DataInitiative/SCALPEL-Extraction).
 
-As [SCALPEL-Flattening](https://github.com/X-DataInitiative/SCALPEL-Flattening) and [SCALPEL-Extraction](https://github.com/X-DataInitiative/SCALPEL-Extraction) perform batch operations, they need to read (resp. write) input (resp. output) data from the file-system (local or HDFS). They are implemented in Scala in order to access Spark's low-level API and take advantage of functional programming and static typing, resulting in rigorous automated testing (94% of the Scala code is covered by unit tests). Both can be configured through textual configuration files or be used as libraries. [SCALPEL-Analysis](https://github.com/X-DataInitiative/SCALPEL-Analysis) is a python module implemented in Python/PySpark and designed for interactive use. It can be used in a Jupyter notebook for instance. This workflow is illustrated in following Fig.
-
-![jpg](resources/Scapel.jpg)
-
-# SCALPEL-Flattening: Flattening Structure
+![jpg](resources/flattening.PNG)
 
 [SCALPEL-Flattening](https://github.com/X-DataInitiative/SCALPEL-Flattening) denormalizes the data “once and for all” to avoid joining many tables each time the data of a patient is accessed. Its input is a set of CSV files extracted from the original SNDS database, which is provided by CNAM
 
